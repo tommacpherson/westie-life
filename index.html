@@ -35,7 +35,10 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:24px}
 <main>
 <section id="home" class="panel active">
 <div class="grid">
-<div class="card dog-card"><div class="pill" id="stage">Puppy</div><div class="dog">🐶</div><div class="dogname" id="dogName">Your Westie</div><p class="small" id="dogLevel">Level 1 · 0 XP</p><div class="progress"><span id="xpbar"></span></div><p class="small" id="xptext">0 / 50 XP to next level</p><div style="font-size:23px">🦴 <b id="treats">0</b> treats</div><p class="small">Complete tasks to earn treats and help your Westie grow.</p><button class="secondary" id="rename">Name your Westie</button></div>
+<div class="card dog-card"><div class="pill" id="stage">Puppy</div><div class="dog">🐶</div><div class="dogname" id="dogName">Your Westie</div><p class="small" id="dogLevel">Level 1 · 0 XP</p><div class="progress"><span id="xpbar"></span></div><p class="small" id="xptext">0 / 50 XP to next level</p><div style="font-size:23px">🦴 <b id="treats">0</b> treats</div><p class="small">Complete tasks to earn treats and help your Westie grow.</p><div style="margin-top:12px">
+  <input id="newDogName" placeholder="Enter your Westie's name">
+  <button class="secondary" id="rename">Save name</button>
+</div></div>
 <div class="card"><h2>Today's focus</h2><div class="money" id="todayCount">0 / 0</div><p class="small">tasks completed today</p><div class="progress"><span id="taskbar"></span></div><p class="small" id="encourage">Small steps count.</p><hr style="border:0;border-top:1px solid var(--line);margin:15px 0"><h3>Money snapshot</h3><div class="money" id="homeBalance">£0.00</div><p class="small">manual current-account balance</p><div class="small" id="potSummary">No savings pots yet.</div></div>
 </div>
 <div class="notice">Your information is saved in this browser on this device. It is not connected to your bank, and this first version does not sync between devices. Export a backup from the Money & pots tab.</div>
