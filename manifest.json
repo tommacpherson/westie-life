@@ -1,0 +1,9 @@
+{
+  "name": "Westie Life",
+  "short_name": "Westie Life",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f3eb",
+  "theme_color": "#e8eee3",
+  "icons": []
+}
